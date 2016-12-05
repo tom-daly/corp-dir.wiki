@@ -61,5 +61,3 @@ Click the 'Download' button
 
 **Step 14:** Enter a comment in the popup (optional), click 'Continue'
 <img src='http://thomasdaly.net/wp-content/uploads/2016/12/step14.png'/>
-
-**This complete's the installation procedures.**
