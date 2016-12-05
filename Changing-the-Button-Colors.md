@@ -1,5 +1,3 @@
-# Changing the Colors #
-
 You must be a site administrator in order to change the colors or the buttons on the corporate directory web part. The Gear icon will not be visible to users that are not site administrators.
 
 **Step 1:** Click on 'Gear' icon in the web part
