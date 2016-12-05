@@ -5,4 +5,6 @@
 #Issues#
 Please review any open issues before submitting a new issue. <a href='https://github.com/tom-daly/corp-dir/issues'>View All Issues</a>.
 <button onclick='https://github.com/tom-daly/corp-dir/issues'></button>
+
 #Questions / Comments#
+If you need to reach out to me directly, please contact me first through my blog. <a href='http://thomasdaly.net/contact/'>Contact Form</a>
