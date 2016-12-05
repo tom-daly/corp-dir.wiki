@@ -1,5 +1,5 @@
 #Table of Contents#
-*Test
--TEST\
-+test
+* Getting Started
+* Changing the Button Colors
+
 
