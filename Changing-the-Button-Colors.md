@@ -11,4 +11,4 @@ You must be a site administrator in order to change the colors or the buttons on
 **Step 3:** Click 'Save' to lock in your changes
 ![](http://thomasdaly.net/wp-content/uploads/2016/12/cc-step3.png)
 
-** This completes changing the colors. **
+**This completes changing the colors.**
