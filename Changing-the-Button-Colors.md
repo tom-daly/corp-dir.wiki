@@ -1,4 +1,4 @@
-You must be a site administrator in order to change the colors or the buttons on the corporate directory web part. The Gear icon will not be visible to users that are not site administrators.
+_You must be a site administrator in order to change the colors or the buttons on the corporate directory web part. The Gear icon will not be visible to users that are not site administrators._
 
 **Step 1:** Click on 'Gear' icon in the web part
 ![](http://thomasdaly.net/wp-content/uploads/2016/12/cc-step1.png)
