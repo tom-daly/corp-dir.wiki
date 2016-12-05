@@ -11,5 +11,3 @@ _The Gear icon will not be visible to users that are not site administrators._
 
 **Step 3:** Click 'Save' to lock in your changes
 ![](http://thomasdaly.net/wp-content/uploads/2016/12/cc-step3.png)
-
-**This completes changing the colors.**
