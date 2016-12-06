@@ -1,3 +1,11 @@
+#Instructions#
+Watch the annotated video or use the step by step instructions below. 
+
+##Video##
+The video is watermarked and potentially too fast. I'm working on getting a valid camtasia license and slowing the speed down. It's currently posted and usable. YouTube you can slow down the video if it's too fast.
+https://youtu.be/33-7jdABaFA
+
+##Step by Step##
 **Pre-Requisites:**
 
 *Site Collection Admin Rights
