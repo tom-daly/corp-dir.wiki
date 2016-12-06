@@ -1,5 +1,5 @@
 #Instructions#
-Watch the annotated video or use the step by step instructions below. 
+Watch the annotated video or use the step by step instructions below. Either way you will still need the WSP file located here > [https://github.com/tom-daly/corp-dir/blob/master/WSP/CorpDir.SharePoint.wsp](https://github.com/tom-daly/corp-dir/blob/master/WSP/CorpDir.SharePoint.wsp)
 
 ##Video##
 The video is watermarked and potentially too fast. I'm working on getting a valid camtasia license and slowing the speed down. It's currently posted and usable. YouTube you can slow down the video if it's too fast.
