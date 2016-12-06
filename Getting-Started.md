@@ -7,7 +7,6 @@ Watch the annotated video or use the step by step instructions below.
 ##Video##
 The video & step by step instructions are the same. Pick your preference.
 [https://youtu.be/ctinMAxNLf8](https://youtu.be/ctinMAxNLf8)
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/ctinMAxNLf8" frameborder="0" allowfullscreen></iframe>`
 
 ##Step by Step##
 **Pre-Requisites:**
